@@ -1,71 +1,53 @@
-# CodeChef Contest & Practice Solutions
+<div align="center">
 
-Archive of **65** accepted competitive programming solutions by [@akash_coder_09](https://codechef.com/users/akash_coder_09).
+<img src="https://images.weserv.nl/?url=github.com/PushMyCode-HQ.png&w=140&h=140&mask=corners&mrad=28" width="70" height="70" alt="PushMyCode Logo" />
 
-| # | Problem | Rating | Solution |
-| :--- | :--- | :--- | :--- |
-| 1 | [ADDIS - Additive Dissonance](./ADDIS/) | 1064 | [ADDIS.cpp](./ADDIS/ADDIS.cpp) |
-| 2 | [ALARMM - Alarmmm](./ALARMM/) | 987 | [ALARMM.cpp](./ALARMM/ALARMM.cpp) |
-| 3 | [ALRMALRT - Alarm Alert](./ALRMALRT/) | 1311 | [ALRMALRT.cpp](./ALRMALRT/ALRMALRT.cpp) |
-| 4 | [ALTADD - Alternate Adding](./ALTADD/) | 1434 | [ALTADD.cpp](./ALTADD/ALTADD.cpp) |
-| 5 | [ANOTSTR - Another String](./ANOTSTR/) | 1140 | [ANOTSTR.cpp](./ANOTSTR/ANOTSTR.cpp) |
-| 6 | [BETWEEN - Exun Leaderboard](./BETWEEN/) | 213 | [BETWEEN.cpp](./BETWEEN/BETWEEN.cpp) |
-| 7 | [BLUEBLACK - Blue and Black Pens](./BLUEBLACK/) | 156 | [BLUEBLACK.cpp](./BLUEBLACK/BLUEBLACK.cpp) |
-| 8 | [BUSSEAT - Bus Seating](./BUSSEAT/) | 640 | [BUSSEAT.cpp](./BUSSEAT/BUSSEAT.cpp) |
-| 9 | [CARWASH - Car Wash](./CARWASH/) | 1513 | [CARWASH.cpp](./CARWASH/CARWASH.cpp) |
-| 10 | [CHANGEONE7 - Change One](./CHANGEONE7/) | 738 | [CHANGEONE7.cpp](./CHANGEONE7/CHANGEONE7.cpp) |
-| 11 | [CHKEV - Check Even](./CHKEV/) | 275 | [CHKEV.cpp](./CHKEV/CHKEV.cpp) |
-| 12 | [CHOCCUT - Chocolate Cutting](./CHOCCUT/) | 512 | [CHOCCUT.cpp](./CHOCCUT/CHOCCUT.cpp) |
-| 13 | [COLLAPSEE - Collapsee](./COLLAPSEE/) | 1485 | [COLLAPSEE.cpp](./COLLAPSEE/COLLAPSEE.cpp) |
-| 14 | [DIFFGCD - Difference is GCD](./DIFFGCD/) | 1345 | [DIFFGCD.cpp](./DIFFGCD/DIFFGCD.cpp) |
-| 15 | [ECHOECHO - Echo](./ECHOECHO/) | 231 | [ECHOECHO.cpp](./ECHOECHO/ECHOECHO.cpp) |
-| 16 | [EGGBUY - Buying Eggs](./EGGBUY/) | 181 | [EGGBUY.cpp](./EGGBUY/EGGBUY.cpp) |
-| 17 | [EQLZR - Equalizer](./EQLZR/) | 1430 | [EQLZR.cpp](./EQLZR/EQLZR.cpp) |
-| 18 | [EVENODDS - Even the Odds](./EVENODDS/) | 866 | [EVENODDS.cpp](./EVENODDS/EVENODDS.cpp) |
-| 19 | [EXKEYPAD - The Sticky Keypad](./EXKEYPAD/) | 1481 | [EXKEYPAD.cpp](./EXKEYPAD/EXKEYPAD.cpp) |
-| 20 | [EXPRIZE - The Prize Ladder](./EXPRIZE/) | 1424 | [EXPRIZE.cpp](./EXPRIZE/EXPRIZE.cpp) |
-| 21 | [EXQUIZ - Exun Quiz](./EXQUIZ/) | 931 | [EXQUIZ.cpp](./EXQUIZ/EXQUIZ.cpp) |
-| 22 | [EXSHAKE - Exun Handshake](./EXSHAKE/) | 815 | [EXSHAKE.cpp](./EXSHAKE/EXSHAKE.cpp) |
-| 23 | [FIT - Fitness](./FIT/) | 258 | [FIT.cpp](./FIT/FIT.cpp) |
-| 24 | [FIXEDPTS - Fixed Points](./FIXEDPTS/) | 884 | [FIXEDPTS.cpp](./FIXEDPTS/FIXEDPTS.cpp) |
-| 25 | [GDTURN - Good Turn](./GDTURN/) | 238 | [GDTURN.cpp](./GDTURN/GDTURN.cpp) |
-| 26 | [GOODSUBSETEZ - Good Subset (Easy)](./GOODSUBSETEZ/) | 1401 | [GOODSUBSETEZ.cpp](./GOODSUBSETEZ/GOODSUBSETEZ.cpp) |
-| 27 | [HALFPIE - Half-Price Pie](./HALFPIE/) | 745 | [HALFPIE.cpp](./HALFPIE/HALFPIE.cpp) |
-| 28 | [LISH - Limited Ingredient Shopping](./LISH/) | 1050 | [LISH.cpp](./LISH/LISH.cpp) |
-| 29 | [LITUP - Lit Up](./LITUP/) | 1114 | [LITUP.cpp](./LITUP/LITUP.cpp) |
-| 30 | [MAXSUM77 - Maximum Sum](./MAXSUM77/) | 990 | [MAXSUM77.cpp](./MAXSUM77/MAXSUM77.cpp) |
-| 31 | [MINRECT - Recangle Covering](./MINRECT/) | 1075 | [MINRECT.cpp](./MINRECT/MINRECT.cpp) |
-| 32 | [MISMO - Minimum Smoke](./MISMO/) | 1650 | [MISMO.cpp](./MISMO/MISMO.cpp) |
-| 33 | [MISSINGNUM7 - Missing Number](./MISSINGNUM7/) | 151 | [MISSINGNUM7.cpp](./MISSINGNUM7/MISSINGNUM7.cpp) |
-| 34 | [ODDPWD - Odd Password](./ODDPWD/) | 123 | [ODDPWD.cpp](./ODDPWD/ODDPWD.cpp) |
-| 35 | [PGNATK - Pigeon Attack](./PGNATK/) | 620 | [PGNATK.cpp](./PGNATK/PGNATK.cpp) |
-| 36 | [POSSROLL - Possible Roll](./POSSROLL/) | 289 | [POSSROLL.cpp](./POSSROLL/POSSROLL.cpp) |
-| 37 | [REACHWT - Reach Weight](./REACHWT/) | 530 | [REACHWT.cpp](./REACHWT/REACHWT.cpp) |
-| 38 | [REDBLUE7 - Red and Blue Elements](./REDBLUE7/) | 1290 | [REDBLUE7.cpp](./REDBLUE7/REDBLUE7.cpp) |
-| 39 | [RETAR - Funding ETA 6](./RETAR/) | -1 | [RETAR.cpp](./RETAR/RETAR.cpp) |
-| 40 | [RHYDOOR - Rhythmic Door](./RHYDOOR/) | 687 | [RHYDOOR.cpp](./RHYDOOR/RHYDOOR.cpp) |
-| 41 | [SANDWICH7 - Sandwiches](./SANDWICH7/) | 303 | [SANDWICH7.cpp](./SANDWICH7/SANDWICH7.cpp) |
-| 42 | [SCOCN -  Second Occurrence](./SCOCN/) | 870 | [SCOCN.cpp](./SCOCN/SCOCN.cpp) |
-| 43 | [SEATING7 - Seating](./SEATING7/) | 913 | [SEATING7.cpp](./SEATING7/SEATING7.cpp) |
-| 44 | [SHARING - Sharing Cookies](./SHARING/) | 232 | [SHARING.cpp](./SHARING/SHARING.cpp) |
-| 45 | [SQUASH - Squash](./SQUASH/) | 942 | [SQUASH.cpp](./SQUASH/SQUASH.cpp) |
-| 46 | [STAIRCASE7 - Staircase Edits](./STAIRCASE7/) | 1211 | [STAIRCASE7.cpp](./STAIRCASE7/STAIRCASE7.cpp) |
-| 47 | [START01 - Number Mirror](./START01/) | 420 | [START01.cpp](./START01/START01.cpp) |
-| 48 | [SYN1V2 - SYN1V2](./SYN1V2/) | Unrated | [SYN1V2.cpp](./SYN1V2/SYN1V2.cpp) |
-| 49 | [SYN1V2A - SYN1V2A](./SYN1V2A/) | Unrated | [SYN1V2A.cpp](./SYN1V2A/SYN1V2A.cpp) |
-| 50 | [SYN2V2 - SYN2V2](./SYN2V2/) | Unrated | [SYN2V2.cpp](./SYN2V2/SYN2V2.cpp) |
-| 51 | [SYN3V2 - SYN3V2](./SYN3V2/) | Unrated | [SYN3V2.cpp](./SYN3V2/SYN3V2.cpp) |
-| 52 | [SYN4V2 - SYN4V2](./SYN4V2/) | Unrated | [SYN4V2.cpp](./SYN4V2/SYN4V2.cpp) |
-| 53 | [SYN5V2 - SYN5V2](./SYN5V2/) | Unrated | [SYN5V2.cpp](./SYN5V2/SYN5V2.cpp) |
-| 54 | [SYN6AV2 - SYN6AV2](./SYN6AV2/) | Unrated | [SYN6AV2.cpp](./SYN6AV2/SYN6AV2.cpp) |
-| 55 | [SYN6V2 - SYN6V2](./SYN6V2/) | Unrated | [SYN6V2.cpp](./SYN6V2/SYN6V2.cpp) |
-| 56 | [SYN7V2 - SYN7V2](./SYN7V2/) | Unrated | [SYN7V2.cpp](./SYN7V2/SYN7V2.cpp) |
-| 57 | [SYN8V2 - SYN8V2](./SYN8V2/) | Unrated | [SYN8V2.cpp](./SYN8V2/SYN8V2.cpp) |
-| 58 | [SYN9V2 - SYN9V2](./SYN9V2/) | Unrated | [SYN9V2.cpp](./SYN9V2/SYN9V2.cpp) |
-| 59 | [THREEGAME - Three Player Game](./THREEGAME/) | 1558 | [THREEGAME.cpp](./THREEGAME/THREEGAME.cpp) |
-| 60 | [TYPWRL - Typing World](./TYPWRL/) | 807 | [TYPWRL.cpp](./TYPWRL/TYPWRL.cpp) |
-| 61 | [UNPALIN - Unpalindrome](./UNPALIN/) | 1583 | [UNPALIN.cpp](./UNPALIN/UNPALIN.cpp) |
-| 62 | [UNQSHF - Unequal Shuffle](./UNQSHF/) | 726 | [UNQSHF.cpp](./UNQSHF/UNQSHF.cpp) |
-| 63 | [WATERMOVE - Water Moving (Min)](./WATERMOVE/) | 1300 | [WATERMOVE.cpp](./WATERMOVE/WATERMOVE.cpp) |
-| 64 | [WATERMOVE2 - Water Moving (Max)](./WATERMOVE2/) | 934 | [WATERMOVE2.cpp](./WATERMOVE2/WATERMOVE2.cpp) |
-| 65 | [WRSTP - One Wrong Step](./WRSTP/) | 1070 | [WRSTP.cpp](./WRSTP/WRSTP.cpp) |
+# Coding Solutions
+
+![Total Solved](https://img.shields.io/badge/Total_Solved-1-blue?style=for-the-badge)
+![Streak](https://img.shields.io/badge/Streak-1_days-orange?style=for-the-badge)
+![Last Synced](https://img.shields.io/badge/Last_Synced-2026--12--20-green?style=for-the-badge)
+
+> 🚀 Auto-synced by [**PushMyCode**](https://github.com/PushMyCode-HQ) — solve it, forget it, it's on GitHub.
+
+</div>
+
+---
+
+## 📊 Stats
+
+| Difficulty | Solved |
+|:---:|:---:|
+| 🟢 Easy | **1** |
+| 🟡 Medium | **0** |
+| 🔴 Hard | **0** |
+| **Total** | **1** |
+
+## 🛠️ Languages
+
+| Language | Solutions |
+|:---:|:---:|
+| C++ | **1** |
+
+## 📂 Repository Structure
+
+```
+📦 coding-solutions/
+├── leetcode/
+│   ├── easy/
+│   ├── medium/
+│   └── hard/
+├── hackerrank/
+├── codechef/
+├── codeforces/
+├── codingninjas/
+└── gfg/
+```
+
+---
+
+<div align="center">
+
+*Last updated: 2026-12-20* · Powered by [**PushMyCode**](https://github.com/PushMyCode-HQ)
+
+</div>
