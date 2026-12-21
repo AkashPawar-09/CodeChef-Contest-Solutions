@@ -18,7 +18,5 @@ Find the minimum possible value of the maximum frequency of any integer in $B$.
 
 More formally, for an integer $Y$, define $\text{freq}_B(Y)$ to be the number of occurrences of $Y$ in array $B$.  
 Your task is to minimize the value
-$$
-\max_Y \left(\operatorname{freq}_B(Y)\right)
-$$
+$\max_Y \left(\operatorname{freq}_B(Y)\right)$
 by choosing the integer $X$ and adding/subtracting appropriately to obtain the array $B$.

@@ -11,9 +11,7 @@ You are given two integers $L$ and $R$.
 
 You have with you all the integers from $L$ to $R$, inclusive of both ends.  
 That is, you have with you the integers
-$$
-\{L, L+1, L+2, \ldots, R\}
-$$
+$\{L, L+1, L+2, \ldots, R\}$
 
 Are any of these integers **even**?
 
