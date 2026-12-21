@@ -1,53 +1,65 @@
-<div align="center">
+# # CodeChef Contest Solutions
 
-<img src="https://images.weserv.nl/?url=github.com/PushMyCode-HQ.png&w=140&h=140&mask=corners&mrad=28" width="70" height="70" alt="PushMyCode Logo" />
+A curated archive of my accepted **CodeChef Starters** and rated contest submissions written in **C++**. Each folder contains the official problem statement (`README.md`) along with my accepted solution.
 
-# Coding Solutions
-
-![Total Solved](https://img.shields.io/badge/Total_Solved-1-blue?style=for-the-badge)
-![Streak](https://img.shields.io/badge/Streak-1_days-orange?style=for-the-badge)
-![Last Synced](https://img.shields.io/badge/Last_Synced-2026--12--20-green?style=for-the-badge)
-
-> 🚀 Auto-synced by [**PushMyCode**](https://github.com/PushMyCode-HQ) — solve it, forget it, it's on GitHub.
-
-</div>
+🔗 **CodeChef Profile:** [akash_coder_09](https://codechef.com)
 
 ---
 
-## 📊 Stats
+## $ Repository Overview
 
-| Difficulty | Solved |
-|:---:|:---:|
-| 🟢 Easy | **1** |
-| 🟡 Medium | **0** |
-| 🔴 Hard | **0** |
-| **Total** | **1** |
+| Metric | Details |
+| :--- | :--- |
+| **Total Contest Problems** | `53` Accepted Solutions |
+| **Primary Language** | C++ (100%) |
+| **Contest Focus** | CodeChef Starters & Rated Contests |
+| **Active Since** | August 15, 2026 |
 
-## 🛠️ Languages
+---
+## 📂 Solved Contest Problems
 
-| Language | Solutions |
-|:---:|:---:|
-| C++ | **1** |
+All problems below were solved during live CodeChef contests:
 
-## 📂 Repository Structure
-
-```
-📦 coding-solutions/
-├── leetcode/
-│   ├── easy/
-│   ├── medium/
-│   └── hard/
-├── hackerrank/
-├── codechef/
-├── codeforces/
-├── codingninjas/
-└── gfg/
-```
+| # | Problem Code | Folder | │ | # | Problem Code | Folder |
+| :-: | :--- | :--- | :-: | :-: | :--- | :--- |
+| 1 | **ADDIS** | [`/ADDIS`](./ADDIS) | │ | 28 | **LITUP** | [`/LITUP`](./LITUP) |
+| 2 | **ALARMM** | [`/ALARMM`](./ALARMM) | │ | 29 | **MAXSUM77** | [`/MAXSUM77`](./MAXSUM77) |
+| 3 | **ALRMALRT** | [`/ALRMALRT`](./ALRMALRT) | │ | 30 | **MINRECT** | [`/MINRECT`](./MINRECT) |
+| 4 | **ALTADD** | [`/ALTADD`](./ALTADD) | │ | 31 | **MISMO** | [`/MISMO`](./MISMO) |
+| 5 | **ANOTSTR** | [`/ANOTSTR`](./ANOTSTR) | │ | 32 | **MISSINGNUM7** | [`/MISSINGNUM7`](./MISSINGNUM7) |
+| 6 | **BETWEEN** | [`/BETWEEN`](./BETWEEN) | │ | 33 | **ODDPWD** | [`/ODDPWD`](./ODDPWD) |
+| 7 | **BLUEBLACK** | [`/BLUEBLACK`](./BLUEBLACK) | │ | 34 | **PGNATK** | [`/PGNATK`](./PGNATK) |
+| 8 | **BUSSEAT** | [`/BUSSEAT`](./BUSSEAT) | │ | 35 | **POSSROLL** | [`/POSSROLL`](./POSSROLL) |
+| 9 | **CARWASH** | [`/CARWASH`](./CARWASH) | │ | 36 | **REACHWT** | [`/REACHWT`](./REACHWT) |
+| 10 | **CHANGEONE7** | [`/CHANGEONE7`](./CHANGEONE7) | │ | 37 | **REDBLUE7** | [`/REDBLUE7`](./REDBLUE7) |
+| 11 | **CHKEV** | [`/CHKEV`](./CHKEV) | │ | 38 | **RETAR** | [`/RETAR`](./RETAR) |
+| 12 | **CHOCCUT** | [`/CHOCCUT`](./CHOCCUT) | │ | 39 | **RHYDOOR** | [`/RHYDOOR`](./RHYDOOR) |
+| 13 | **COLLAPSEE** | [`/COLLAPSEE`](./COLLAPSEE) | │ | 40 | **SANDWICH7** | [`/SANDWICH7`](./SANDWICH7) |
+| 14 | **DIFFGCD** | [`/DIFFGCD`](./DIFFGCD) | │ | 41 | **SCOCN** | [`/SCOCN`](./SCOCN) |
+| 15 | **ECHOECHO** | [`/ECHOECHO`](./ECHOECHO) | │ | 42 | **SEATING7** | [`/SEATING7`](./SEATING7) |
+| 16 | **EGGBUY** | [`/EGGBUY`](./EGGBUY) | │ | 43 | **SHARING** | [`/SHARING`](./SHARING) |
+| 17 | **EQLZR** | [`/EQLZR`](./EQLZR) | │ | 44 | **SQUASH** | [`/SQUASH`](./SQUASH) |
+| 18 | **EVENODDS** | [`/EVENODDS`](./EVENODDS) | │ | 45 | **STAIRCASE7** | [`/STAIRCASE7`](./STAIRCASE7) |
+| 19 | **EXKEYPAD** | [`/EXKEYPAD`](./EXKEYPAD) | │ | 46 | **THREEGAME** | [`/THREEGAME`](./THREEGAME) |
+| 20 | **EXPRIZE** | [`/EXPRIZE`](./EXPRIZE) | │ | 47 | **TYPWRL** | [`/TYPWRL`](./TYPWRL) |
+| 21 | **EXQUIZ** | [`/EXQUIZ`](./EXQUIZ) | │ | 48 | **UNPALIN** | [`/UNPALIN`](./UNPALIN) |
+| 22 | **EXSHAKE** | [`/EXSHAKE`](./EXSHAKE) | │ | 49 | **UNQSHF** | [`/UNQSHF`](./UNQSHF) |
+| 23 | **FIXEDPTS** | [`/FIXEDPTS`](./FIXEDPTS) | │ | 50 | **WATERMOVE** | [`/WATERMOVE`](./WATERMOVE) |
+| 24 | **GDTURN** | [`/GDTURN`](./GDTURN) | │ | 51 | **WATERMOVE2** | [`/WATERMOVE2`](./WATERMOVE2) |
+| 25 | **GOODSUBSETEZ** | [`/GOODSUBSETEZ`](./GOODSUBSETEZ) | │ | 52 | **WRSTP** | [`/WRSTP`](./WRSTP) |
+| 26 | **HALFPIE** | [`/HALFPIE`](./HALFPIE) | │ | 53 | **ADDIS (Rating 1064)** | [`/codechef/easy/ADDIS-Rating-1064`](./codechef/easy/ADDIS-Rating-1064) |
+| 27 | **LISH** | [`/LISH`](./LISH) | │ | | | |
 
 ---
 
-<div align="center">
+## ~ Folder Structure
 
-*Last updated: 2026-12-20* · Powered by [**PushMyCode**](https://github.com/PushMyCode-HQ)
+```text
+CodeChef-Contest-Solutions/
+├── <PROBLEM_CODE>/
+│   ├── README.md          # Problem statement, constraints, and examples
+│   └── solution.cpp       # Accepted C++ contest submission
+└── README.md              # Repository overview & problem index
+```
 
-</div>
+---
