@@ -1,38 +1,21 @@
 # [MINRECT - Recangle Covering](https://codechef.com/problems/MINRECT)
 
-- **Platform:** [CodeChef](https://codechef.com/problems/MINRECT)
-- **Difficulty Rating:** 1075
-- **Language:** C++
-- **Solution:** [MINRECT.cpp](./MINRECT.cpp)
-
----
+* **Platform:** CodeChef
+* **Difficulty Rating:** 1075
+* **Language:** C++
+* **Solution:** [MINRECT.cpp](./MINRECT.cpp)
 
 ## Problem Statement
 
-This is an example problem statement in markdown, and a mini guide on writing statements. Please make sure to remove everything here before publishing your problem.
+You are given a binary grid with $N$ rows and $M$ columns. The grid contains at least one cell equal to $1$.  
+The cell at the intersection of the $i$-th row and $j$-th column is denoted $(i, j)$.
 
-- Codechef uses markdown for its problem statements. Markdown syntax can be found [here](https://github.com/showdownjs/showdown/wiki/Showdown's-Markdown-syntax). Note the `[text](link)` syntax to insert a hyperlink.
-- Codechef also uses $\LaTeX$ to render mathematical expressions, and you are advised to make liberal use of it to make your statement look good.
-- Text can be made **bold** or *italicized*.
-- **Do not** use HTML tags (p, ul, li, pre, br, ...) in the statement.
-- To insert an image, first upload it to an online hosting service (for an official contest, ask a Codechef admin to do this for you - this is important) and then use the following syntax: `![alt text](link-to-image)`.
-- If your problem doesn't contain subtasks, ensure that the Subtasks section below is disabled.
+A *rectangular sub-grid* is a rectangular region of the grid.  
+Formally, it is defined by two cells $(x_1, y_1)$ and $(x_2, y_2)$ such that $x_1 \le x_2$ and $y_1 \le y_2$, and contains all cells $(i, j)$ such that:
+- $x_1 \le i \le x_2$, and
+- $y_1 \le j \le y_2$.
 
-If you face any issues, either contact a Codechef admin directly or send us an email at help@codechef.com.
+The area of a rectangular sub-grid is defined to be the number of cells it contains.
 
-Below is an example problem statement that uses some of the above-mentioned features.
-
----------
-
-Chef has a simple undirected graph $G$ with $N$ vertices and $M$ edges. A [subgraph](https://mathworld.wolfram.com/Subgraph.html) $H$ of $G$ is called *good* if:
-- $H$ is connected
-- $H$ contains all $N$ vertices of $G$
-- There is a unique path between any two vertices in $H$, using only edges in $H$
-
-Count the number of *good* subgraphs of $G$. Since this number might be large, report it modulo $10^9 + 7$.
-
-In other news, here's a completely unrelated image:
-
-![](https://s3.amazonaws.com/codechef_shared/download/Images/START41/ss3.png).
-
-All submissions for this problem are available.
+Find the minimum area of a rectangular sub-grid such that the following condition holds:
+- Every cell **not contained** in the sub-grid has the value $0$.

@@ -1,38 +1,14 @@
 # [REDBLUE7 - Red and Blue Elements](https://codechef.com/problems/REDBLUE7)
 
-- **Platform:** [CodeChef](https://codechef.com/problems/REDBLUE7)
-- **Difficulty Rating:** 1290
-- **Language:** C++
-- **Solution:** [REDBLUE7.cpp](./REDBLUE7.cpp)
-
----
+* **Platform:** CodeChef
+* **Difficulty Rating:** 1290
+* **Language:** C++
+* **Solution:** [REDBLUE7.cpp](./REDBLUE7.cpp)
 
 ## Problem Statement
 
-This is an example problem statement in markdown, and a mini guide on writing statements. Please make sure to remove everything here before publishing your problem.
+You are given an array $A$ of $N$ integers. You want to colour each element either red or blue. 
 
-- Codechef uses markdown for its problem statements. Markdown syntax can be found [here](https://github.com/showdownjs/showdown/wiki/Showdown's-Markdown-syntax). Note the `[text](link)` syntax to insert a hyperlink.
-- Codechef also uses $\LaTeX$ to render mathematical expressions, and you are advised to make liberal use of it to make your statement look good.
-- Text can be made **bold** or *italicized*.
-- **Do not** use HTML tags (p, ul, li, pre, br, ...) in the statement.
-- To insert an image, first upload it to an online hosting service (for an official contest, ask a Codechef admin to do this for you - this is important) and then use the following syntax: `![alt text](link-to-image)`.
-- If your problem doesn't contain subtasks, ensure that the Subtasks section below is disabled.
+After doing so, let $S_R$ denote the sum of all red elements, $S_B$ denote the sum of all blue elements, $C_R$ denote the count of red elements, and $C_B$ denote the count of blue elements.
 
-If you face any issues, either contact a Codechef admin directly or send us an email at help@codechef.com.
-
-Below is an example problem statement that uses some of the above-mentioned features.
-
----------
-
-Chef has a simple undirected graph $G$ with $N$ vertices and $M$ edges. A [subgraph](https://mathworld.wolfram.com/Subgraph.html) $H$ of $G$ is called *good* if:
-- $H$ is connected
-- $H$ contains all $N$ vertices of $G$
-- There is a unique path between any two vertices in $H$, using only edges in $H$
-
-Count the number of *good* subgraphs of $G$. Since this number might be large, report it modulo $10^9 + 7$.
-
-In other news, here's a completely unrelated image:
-
-![](https://s3.amazonaws.com/codechef_shared/download/Images/START41/ss3.png).
-
-All submissions for this problem are available.
+Find the maximum possible value of $S_R \cdot C_B + S_B \cdot C_R$ over all possible colourings.

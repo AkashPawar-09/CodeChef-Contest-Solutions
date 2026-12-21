@@ -1,38 +1,18 @@
 # [EVENODDS - Even the Odds](https://codechef.com/problems/EVENODDS)
 
-- **Platform:** [CodeChef](https://codechef.com/problems/EVENODDS)
-- **Difficulty Rating:** 866
-- **Language:** C++
-- **Solution:** [EVENODDS.cpp](./EVENODDS.cpp)
-
----
+* **Platform:** CodeChef
+* **Difficulty Rating:** 866
+* **Language:** C++
+* **Solution:** [EVENODDS.cpp](./EVENODDS.cpp)
 
 ## Problem Statement
 
-This is an example problem statement in markdown, and a mini guide on writing statements. Please make sure to remove everything here before publishing your problem.
+An array is called **balanced** if it contains an even number of odd integers.  
+In particular, an array with no odd integers is considered balanced too.
 
-- Codechef uses markdown for its problem statements. Markdown syntax can be found [here](https://github.com/showdownjs/showdown/wiki/Showdown's-Markdown-syntax). Note the `[text](link)` syntax to insert a hyperlink.
-- Codechef also uses $\LaTeX$ to render mathematical expressions, and you are advised to make liberal use of it to make your statement look good.
-- Text can be made **bold** or *italicized*.
-- **Do not** use HTML tags (p, ul, li, pre, br, ...) in the statement.
-- To insert an image, first upload it to an online hosting service (for an official contest, ask a Codechef admin to do this for you - this is important) and then use the following syntax: `![alt text](link-to-image)`.
-- If your problem doesn't contain subtasks, ensure that the Subtasks section below is disabled.
+You are given an array $A$ of length $N$.  
+Find the **maximum** length of a non-empty contiguous subarray of $A$ that is balanced.
 
-If you face any issues, either contact a Codechef admin directly or send us an email at help@codechef.com.
-
-Below is an example problem statement that uses some of the above-mentioned features.
-
----------
-
-Chef has a simple undirected graph $G$ with $N$ vertices and $M$ edges. A [subgraph](https://mathworld.wolfram.com/Subgraph.html) $H$ of $G$ is called *good* if:
-- $H$ is connected
-- $H$ contains all $N$ vertices of $G$
-- There is a unique path between any two vertices in $H$, using only edges in $H$
-
-Count the number of *good* subgraphs of $G$. Since this number might be large, report it modulo $10^9 + 7$.
-
-In other news, here's a completely unrelated image:
-
-![](https://s3.amazonaws.com/codechef_shared/download/Images/START41/ss3.png).
-
-All submissions for this problem are available.
+More formally, find the maximum possible value of $R-L+1$ across all pairs $(L, R)$ such that:
+- $1 \le L \le R \le N$, and
+- The array $[A_L, A_{L+1}, \ldots, A_R]$ is *balanced*.

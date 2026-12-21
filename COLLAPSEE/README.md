@@ -1,38 +1,27 @@
 # [COLLAPSEE - Collapsee](https://codechef.com/problems/COLLAPSEE)
 
-- **Platform:** [CodeChef](https://codechef.com/problems/COLLAPSEE)
-- **Difficulty Rating:** 1485
-- **Language:** C++
-- **Solution:** [COLLAPSEE.cpp](./COLLAPSEE.cpp)
-
----
+* **Platform:** CodeChef
+* **Difficulty Rating:** 1485
+* **Language:** C++
+* **Solution:** [COLLAPSEE.cpp](./COLLAPSEE.cpp)
 
 ## Problem Statement
 
-This is an example problem statement in markdown, and a mini guide on writing statements. Please make sure to remove everything here before publishing your problem.
+*While exploring a long-abandoned building, Nikhil discovers a locked room hidden behind a collapsed section of the hallway.  
+Inside, beneath a thick layer of dust, stands a peculiar machine. A row of numbered metal plates stretches across its surface, and an old note is pinned to the wall:  
+"When only one number remains, the truth will remain with it."  
+Curious, Nikhil examines the machine and discovers how it works.*
 
-- Codechef uses markdown for its problem statements. Markdown syntax can be found [here](https://github.com/showdownjs/showdown/wiki/Showdown's-Markdown-syntax). Note the `[text](link)` syntax to insert a hyperlink.
-- Codechef also uses $\LaTeX$ to render mathematical expressions, and you are advised to make liberal use of it to make your statement look good.
-- Text can be made **bold** or *italicized*.
-- **Do not** use HTML tags (p, ul, li, pre, br, ...) in the statement.
-- To insert an image, first upload it to an online hosting service (for an official contest, ask a Codechef admin to do this for you - this is important) and then use the following syntax: `![alt text](link-to-image)`.
-- If your problem doesn't contain subtasks, ensure that the Subtasks section below is disabled.
+---
 
-If you face any issues, either contact a Codechef admin directly or send us an email at help@codechef.com.
+There are $N$ numbered metal plates, arranged in a row. The $i$-th plate from the left has the value $A_i$ written on it.
 
-Below is an example problem statement that uses some of the above-mentioned features.
+Nikhil can do the following:
+- Choose two adjacent metal plates.  
+Let the left plate have value $X$ and the right plate have value $Y$.
+- Remove both plates, and insert a single plate with value $Y - X$ in their place.  
+The order of the other plates remains unchanged.
 
----------
+This must be repeated $N-1$ times, till only a single plate remains.
 
-Chef has a simple undirected graph $G$ with $N$ vertices and $M$ edges. A [subgraph](https://mathworld.wolfram.com/Subgraph.html) $H$ of $G$ is called *good* if:
-- $H$ is connected
-- $H$ contains all $N$ vertices of $G$
-- There is a unique path between any two vertices in $H$, using only edges in $H$
-
-Count the number of *good* subgraphs of $G$. Since this number might be large, report it modulo $10^9 + 7$.
-
-In other news, here's a completely unrelated image:
-
-![](https://s3.amazonaws.com/codechef_shared/download/Images/START41/ss3.png).
-
-All submissions for this problem are available.
+Given the initial values on the plates, determine the **maximum** possible final value after exactly $N - 1$ operations.
